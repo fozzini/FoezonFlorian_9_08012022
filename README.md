@@ -4,6 +4,8 @@
 
 🇫🇷 Application de notes de frais : corrections de bugs, tests unitaires et tests d'intégration.
 
+<p dir="rtl">🇸🇦 تطبيق لتقارير المصاريف: إصلاح أخطاء، اختبارات وحدة واختبارات تكامل.</p>
+
 ## Features
 
 - Bugs fixed on an existing code base
